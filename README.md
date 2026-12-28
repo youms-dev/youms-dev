@@ -72,3 +72,5 @@ I'm open to interesting projects, technical discussions, and collaboration oppor
 
 - Portfolio: [https://youms.site](https://youms.site)
 - GitHub: [https://github.com/youms-dev](https://github.com/youms-dev)
+- GitLab: [https://gilab.com/youms.dev](https://gitlab.com/youms.dev)
+- LinkedIn: [https://linkedin.com/in/youmbi-le-duc](https://linkedin.com/in/youmbi-le-duc)
