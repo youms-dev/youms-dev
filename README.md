@@ -71,4 +71,4 @@ A QR-code-based access control solution designed to streamline student verificat
 I'm open to interesting projects, technical discussions, and collaboration opportunities.
 
 - Portfolio: [https://youms.site](https://youms.site)
-- GitHub: [https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- GitHub: [https://github.com/youms-dev](https://github.com/youms-dev)
